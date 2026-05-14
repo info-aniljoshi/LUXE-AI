@@ -1,0 +1,9 @@
+room_type,season,guests,price
+Standard,Winter,2,5000
+Standard,Summer,2,6500
+Deluxe,Summer,4,12000
+Deluxe,Winter,3,9500
+Presidential,Peak,6,45000
+Presidential,Summer,5,38000
+Suite,Peak,4,25000
+Suite,Winter,3,18000
